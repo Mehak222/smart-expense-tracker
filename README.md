@@ -57,6 +57,3 @@ A modern, full-stack web application designed for tracking, analyzing, and gaini
    ```
    
 Navigate your browser to `http://localhost:5173`. Create an account and start tracking!
-
-## 📄 License
-This project is open-source and free to use.
